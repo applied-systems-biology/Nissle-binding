@@ -5,3 +5,5 @@ Chamas A, Svensson CM, Maneira C, Sporniak M, Figge MT, Lackner G. Engineering A
 https://pubs.acs.org/asbcd6/article/13/12/4027/142091/Engineering-Adhesion-of-the-Probiotic-Strain
 
 The Pipeline was developed in JIPipe 5.3.0 and have been tested on JIPipe version 6.0.0 as well.
+
+For testing, unzip the Test Data.zip file and set the appropriate path in the initial Path node.
